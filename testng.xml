@@ -1,0 +1,14 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="bstackdemo-suite">
+    <listeners>
+        <listener class-name="listeners.TestListener" />
+    </listeners>
+    <test name="bstackdemo-tests">
+        <classes>
+            <class name="tests.LoginTest"/>
+            <class name="tests.AddToCartTest"/>
+            <class name="tests.CheckoutTest"/>
+        </classes>
+    </test>
+</suite>
